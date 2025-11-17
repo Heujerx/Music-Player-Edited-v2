@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block title %}Profile Page{% endblock %}
+
+{% block content %}
+<header class="profile-header">
+    <h1>About Me</h1>
+</header>
+
+<section class="profile-section">
+    <div class="profile-card">
+
+        <div class="profile-container">
+            <div class="profile-photo">
+                <img src="{{ url_for('static', filename='Lama.jpg') }}" alt="Profile Photo">
+            </div>
+            <p class="profile-name">Jeremiah Heu</p>
+            <p class="profile-role">Professional Music Listener</p>
+        </div>
+
+        <div class="profile-bio">
+            <p>I am a professional music listener with 25 years of experience. I have lead worship in my church, made songs of my own, and even went through a music productions program that gave me knowledge to make beats. </p>
+            <p>Being exposed to all kinds of music genre, I gravitate towards indie pop, R&B, and electronic music, combining smooth vocals, rich instrumentation, and dreamy electronic textures. I also love listening to contemporary worship music as well especially when I lead my church into worship. Some of my favorite influences include:</p>
+            <p>* Keshi and Justin Bieber, for their soulful R&B tones and intimate, heartfelt delivery.</p>
+            <p>* The 1975 and The Band Camino, for their full-band energy, dynamic arrangements, and, in the case of The Band Camino, a grungy rock edge.</p>
+            <p>* Porter Robinson, for his cinematic electronic pop that is nostalgic, emotional, and immersive</p>
+            <p>On my page, you will find a collection of songs and artists that inspire me, representing the fusion of genres and sounds I love most.</p>
+        </div>
+
+
+
+    </div>
+</section>
+{% endblock %}

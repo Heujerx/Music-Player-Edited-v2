@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block title %}Music Gallery{% endblock %}
+
+{% block content %}
+<header>
+    <h1>Music Gallery</h1>
+</header>
+	
+  <p>Please be sure to pause any playing music before proceeding to the next!</p>
+
+
+ <div class="gallery">
+    <div class="item">
+        <img src="{{url_for('static', filename='Keshi WANTCHU.jpg') }}" alt="Picture 1">
+        <audio controls>
+            <source src = "{{url_for('static', filename='KeshiWANTCHU.mp3') }}" >
+    </audio>
+    <p>Keshi - WANTCHU</p> 
+    </div>
+
+    <div class="item">
+        <img src="{{ url_for('static', filename='Keshi Soft Spot.jpg') }}" alt="Picture 2">
+        <audio controls>
+            <source src = "{{url_for('static', filename='keshisoftspot.mp3') }}" alt="Keshi- Soft Spot">
+    </audio>
+    <p>Keshi - Soft Spot</p>
+    </div>
+
+    <div class="item">
+        <img src="{{ url_for('static', filename='1975 sincerity is scary.jpg') }}" alt="Picture 3">
+        <audio controls>
+            <source src = "{{url_for('static', filename='SiS.mp3') }}" alt="The 1975 - Sincerity is scary">
+    </audio>
+    <p>The 1975 - Sincerity is scary</p>
+    </div>
+
+    <div class="item">
+        <img src="{{ url_for('static', filename='1975 Happiness.jpeg') }}" alt="Picture 4">
+        <audio controls>
+            <source src = "{{url_for('static', filename='Happiness1975.mp3') }}" alt="The 1975 - Happiness">
+    </audio>
+    <p>The 1975 - Happiness</p>
+    </div>
+
+    <div class="item">
+        <img src="{{ url_for('static', filename='TheBandCamino.jpg') }}" alt="Picture 5">
+        <audio controls>
+            <source src = "{{url_for('static', filename='DaphneBlue.mp3') }}" alt="The Band Camino - Daphne Blue">
+    </audio>
+    <p>The Band Camino - Daphne Blue</p>
+    </div>
+
+    <div class="item">
+        <img src="{{ url_for('static', filename='Swag2.png') }}" alt="Picture 5">
+        <audio controls>
+            <source src = "{{url_for('static', filename='speeddemon.mp3') }}" alt="Keshi - Say">
+    </audio>
+    <p>Justin Bieber - Speed Demon</p>
+    </div>
+
+    <div class="item">
+        <img src="{{ url_for('static', filename='porter.jpg') }}" alt="Picture 5">
+        <audio controls>
+            <source src = "{{url_for('static', filename='GYW.mp3') }}" alt="Keshi - Say">
+    </audio>
+    <p>Porter Robinson - Get your wish</p>
+    </div>
+
+</div>
+{% endblock %}
